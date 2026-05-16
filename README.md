@@ -12,6 +12,6 @@
 
 📫 **Reach me at** — nahmadics@gmail.com · [LinkedIn](https://www.linkedin.com/in/nadira-ahmadi-4ab47b177/) · [Portfolio](https://nadira-ahmadi-portfolio.netlify.app/)
 
-😄 **Pronouns** — Na·di·ra — from Arabic, meaning *scarce and unique*. I like to think the name has good taste. 
+😄 **Pronouns** — Na·di·ra — meaning *scarce and unique*. I like to think the name has good taste. 
 
 ⚡ **Fun fact** — I have a genuine phobia of birds. Pigeons, seagulls, parrots — anything with wings. I've built systems that can read SLA contracts with 87% accuracy, but a pigeon walking too close will end me. Priorities. 🐦❌
