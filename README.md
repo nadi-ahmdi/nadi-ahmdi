@@ -14,4 +14,5 @@
 
 😄 **Pronouns** — Na·di·ra — meaning *scarce and unique*. I like to think the name has good taste. 
 
-⚡ **Fun fact** — I have a genuine phobia of birds. Pigeons, seagulls, parrots — anything with wings. I've built systems that can read SLA contracts with 87% accuracy, but a pigeon walking too close will end me. Priorities. 🐦❌
+🏸 **Outside of Tech** —
+When I'm not coding or looking at datasets, you can usually find me playing competitive badminton, painting, or practicing photography!
